@@ -1,0 +1,71 @@
+═══════════════════════════════════════════════════════════
+   🚀 JOBBODOOBY - QUICK START GUIDE
+═══════════════════════════════════════════════════════════
+
+INSTALLATION (2 Minutes)
+────────────────────────────────────────────────────────────
+
+1. Open Chrome and go to:
+   chrome://extensions/
+
+2. Enable "Developer mode" (toggle in top-right corner)
+
+3. Click "Load unpacked" button
+
+4. Select this folder:
+   /Users/gokul/Automation 101/jobbodooby
+
+5. Done! Look for the JobboDooby icon in your toolbar
+
+═══════════════════════════════════════════════════════════
+
+USAGE
+────────────────────────────────────────────────────────────
+
+AUTOMATIC MODE (Recommended):
+   1. Click JobboDooby icon
+   2. Click "Start Auto-Apply (All Companies)"
+   3. Watch it apply to 42 companies automatically!
+
+MANUAL MODE:
+   1. Go to any job application page
+   2. Click JobboDooby icon
+   3. Click "Fill Current Page"
+
+═══════════════════════════════════════════════════════════
+
+WHAT GETS FILLED
+────────────────────────────────────────────────────────────
+
+✅ Personal Info (Name, Email, Phone, Address)
+✅ Login Credentials (Email, Password)
+✅ Education (USC, Master's, EE, 3.7 GPA)
+✅ Work History (5 years experience)
+✅ Work Authorization (F-1 OPT)
+✅ And 50+ more fields!
+
+═══════════════════════════════════════════════════════════
+
+COMPANIES INCLUDED (42 total)
+────────────────────────────────────────────────────────────
+
+Intel, AMD, NVIDIA, Apple, Qualcomm, Samsung, Broadcom,
+Marvell, Micron, IBM, Arm, MediaTek, SiFive, Tenstorrent,
+Cerebras, Groq, Synopsys, Cadence, TSMC, and 23 more!
+
+═══════════════════════════════════════════════════════════
+
+NEED HELP?
+────────────────────────────────────────────────────────────
+
+Read the full guide: README.md
+
+Troubleshooting:
+- Extension won't load? → Check Developer mode is ON
+- Forms not filling? → Try "Fill Current Page" first
+- Want to stop? → Click "Stop Automation" button
+
+═══════════════════════════════════════════════════════════
+
+Good luck with your job search! 🎉
+

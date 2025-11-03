@@ -1,0 +1,17 @@
+{
+  "Intel": {
+    "workday": true,
+    "careers_url": "https://intel.wd1.myworkdayjobs.com/External",
+    "notes": "Workday site"
+  },
+  "AMD": {
+    "workday": false,
+    "careers_url": "https://careers.amd.com/careers-home/jobs",
+    "notes": "Direct site"
+  },
+  "NVIDIA": {
+    "workday": true,
+    "careers_url": "https://nvidia.eightfold.ai/careers",
+    "notes": "Eightfold site"
+  }
+}

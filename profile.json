@@ -1,0 +1,338 @@
+{
+  "personal_info": {
+    "first_name": "Gokul",
+    "last_name": "Kumar",
+    "full_name": "Gokul P Kumar",
+    "signature": "Gokul P Kumar",
+    "email": "gocoool94leo@gmail.com",
+    "phone": "213 301 9692",
+    "phone_country_code": "+1",
+    "linkedin": "https://www.linkedin.com/in/gokul-pk-4b16b9345/",
+    "how_did_you_hear_about_us": "LinkedIn",
+    "address": {
+      "street": "1200 W 36th Street",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90007",
+      "country": "USA",
+      "country_full": "United States of America"
+    },
+    "work_auth": "F1 OPT",
+    "current_visa_status": "OPT-EAD",
+    "W2 or C2C": "W2",
+    "sponsorship_needed": true,
+    "us_citizen_or_permanent_resident": "No",
+    "citizenship": "India",
+    "citizenship_country": "India",
+    "legal_right_to_work": "Yes",
+    "authorized_to_work_in_us": "Yes (F1 OPT)",
+    "require_work_authorization": "Yes",
+    "will_require_sponsorship": "Yes",
+    "currently_authorized_to_work": "Yes",
+    "gender": "Male",
+    "ethnicity": "Asian",
+    "race_ethnicity": "Asian (Not Hispanic or Latino)",
+    "disability_status": "No, I do not have a disability and have not had one in the past",
+    "veterans_status": "I am not a veteran",
+    "age": 31,
+    "criminal_conviction": "No",
+    "previous_worker": {
+      "qualcomm": "No",
+      "worked_as_intern_temp_consultant": "No"
+    },
+    "relatives": {
+      "close_relative_at_qualcomm": "No",
+      "extended_relative_at_qualcomm": "No"
+    }
+  },
+
+  "education": [
+    {
+      "school": "University of Southern California",
+      "degree": "Master of Science",
+      "major": "Electrical Engineering",
+      "start_date": "2023-08",
+      "end_date": "2025-05",
+      "location": "Los Angeles, CA",
+      "gpa": "3.7"
+    },
+    {
+      "school": "R.V. College of Engineering",
+      "degree": "Bachelor of Engineering",
+      "major": "Electronics and Communications Engineering",
+      "location": "Bengaluru, India"
+    }
+  ],
+
+  "experience": [
+    {
+      "company": "University of Southern California",
+      "title": "Research Assistant",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "location": "Los Angeles, CA",
+      "description": "Characterized HfO2 memristors for neuromorphic computing, achieving 25% improvement in multi-level resistive switching accuracy via I-V curve analysis, supporting scalable cloud infrastructure solutions for Microsoft Azure."
+    },
+    {
+      "company": "Siliconbricks",
+      "title": "Design Engineer",
+      "start_date": "2018-08",
+      "end_date": "2023-12",
+      "description": "Developed comprehensive UVM testbenches in SystemVerilog achieving 100% functional coverage for complex IP/SoC verification. Designed and implemented drivers, monitors, sequencers, and scoreboards for high-performance verification environments. Automated regressions using Jenkins, Python, and Perl, reducing runtime by 35%. Collaborated across design, DFT, and PD teams to validate functionality and ensure first-silicon success."
+    }
+  ],
+
+  "skills": {
+    "verification": [
+      "SystemVerilog",
+      "UVM",
+      "Constrained Random Verification",
+      "Coverage-Driven Verification",
+      "Assertion-Based Verification"
+    ],
+    "methodology": [
+      "Functional Coverage",
+      "Code Coverage",
+      "Formal Verification (LEC)",
+      "CDC Analysis",
+      "Low Power Verification (UPF)"
+    ],
+    "languages": ["SystemVerilog", "Verilog", "VHDL", "Python", "Perl", "C", "C++", "Tcl", "Bash"],
+    "tools": [
+      "Synopsys VCS",
+      "Synopsys Verdi",
+      "ModelSim",
+      "Questa Sim",
+      "VC Formal",
+      "Cadence JasperGold"
+    ],
+    "protocols": ["AXI", "PCIe", "DDR", "I2C", "UART"],
+    "cloud": ["Jenkins", "Kubernetes"],
+    "total_experience_years": 5,
+    "preferred_role": "Verification Engineer"
+  },
+
+  "projects": [
+    {
+      "title": "ATPG and Fault Simulation for SoC",
+      "description": "Implemented RTL fault simulation using D and PODEM algorithms, achieving 95% stuck-at fault coverage. Optimized ATPG/RTPG to reduce test time by 25%."
+    },
+    {
+      "title": "32-bit Out-of-Order CPU Design",
+      "description": "Implemented a high-performance CPU microarchitecture with optimized issue unit and branch predictor, achieving 20% performance uplift."
+    },
+    {
+      "title": "Chip Multi-Processor (CMP) Design",
+      "description": "Architected 4-core CPU with shared L2 cache and MOESI coherence, achieving 40% parallel speedup via lockless LL/SC design."
+    },
+    {
+      "title": "PCIe PHY Layer Design",
+      "description": "Designed PCIe PHY layer achieving 99.9% data integrity with elastic buffer and de-skew FIFO; reduced data latency by 20%."
+    },
+    {
+      "title": "AXI Interconnect for SoC",
+      "description": "Built a 2x4 mesh AXI interconnect, improving throughput by 28% via deterministic routing and write response optimization."
+    }
+  ],
+
+  "preferences": {
+    "locations": ["California", "Texas", "Washington"],
+    "employment_type": "Full-time",
+    "expected_salary": "65 USD/hr",
+    "start_date": "2025-05-15",
+    "relocation": true,
+    "heard_about_role": "Other sources",
+    "position_location_preference": "I am applying for a position both in the United States and outside the United States.",
+    "auto_apply": {
+      "enabled": true,
+      "max_time_per_job": 480000,
+      "skip_amd": true,
+      "auto_approve_changes": true,
+      "default_years_experience": 5
+    }
+  },
+
+  "custom_responses": {
+    "why_company": "I am passionate about working at innovative hardware design companies that push the boundaries of compute performance and verification quality. I enjoy contributing to silicon design flows where verification excellence directly enables first-silicon success. My experience in UVM, SystemVerilog, and SoC-level verification aligns perfectly with companies building next-generation hardware systems.",
+    "security_clearance": "No",
+    "rapid_templates": {
+      "cover_letter_intro": "I am excited to apply for the {position} role at {company}. With 5+ years of verification experience in SystemVerilog and UVM, I am confident I can contribute immediately to your team.",
+      "why_interested": "I am drawn to {company}'s innovation in hardware design and verification. My expertise in {skills} aligns perfectly with your requirements.",
+      "availability": "I am available to start immediately and can relocate if needed.",
+      "salary_negotiable": "My salary expectations are flexible and negotiable based on the complete compensation package."
+    }
+  },
+
+  "eeo_survey": {
+    "gender": "Male",
+    "race_ethnicity": "Asian (Not Hispanic or Latino)",
+    "veterans_status": "I am not a veteran",
+    "disability_status": "No, I do not have a disability and have not had one in the past"
+  },
+
+  "legal_agreements": {
+    "arbitration_agreement": "I consent",
+    "background_check_authorization": "I consent",
+    "terms_and_conditions": "I consent",
+    "confidentiality_notice": "I consent"
+  },
+
+  "form_automation": {
+    "common_questions": {
+      "years_experience": 5,
+      "years_verification": 5,
+      "years_systemverilog": 5,
+      "years_uvm": 4,
+      "years_programming": 7,
+      "years_python": 5,
+      "years_perl": 4,
+      "years_leadership": 3,
+      "salary_expectation": "65 USD/hr",
+      "salary_minimum": "60 USD/hr",
+      "salary_maximum": "75 USD/hr",
+      "annual_salary_expectation": "135000 USD",
+      "notice_period": "Immediate",
+      "willing_to_relocate": "Yes",
+      "require_sponsorship": "Yes",
+      "authorized_to_work": "Yes",
+      "criminal_background": "No",
+      "drug_test_consent": "Yes",
+      "background_check_consent": "Yes",
+      "over_18": "Yes",
+      "age_18_or_older": "Yes",
+      "at_least_18_years_old": "Yes",
+      "us_citizen": "No",
+      "canadian_citizen": "No",
+      "indian_citizen": "Yes",
+      "security_clearance_eligible": "No",
+      "ever_worked_for_company": "No",
+      "previous_employee_id": "No",
+      "previous_wwid": "No",
+      "employee_id_if_previous": "N/A",
+      "relatives_at_company": "No",
+      "referral_source": "LinkedIn",
+      "how_did_you_hear": "LinkedIn",
+      "apply_to_other_positions": "Yes",
+      "available_for_interview": "Yes",
+      "available_start_date": "2025-05-15",
+      "availability_start_date": "After Graduation (For current grads)",
+      "earliest_start_date": "2025-05-15",
+      "graduation_date": "2025-05-15",
+      "currently_employed": "Yes",
+      "notice_period_weeks": "0",
+      "full_time_student": "Yes",
+      "highest_education": "Master's Degree",
+      "highest_degree_completed": "Master's Degree",
+      "degree_completed": "In Progress",
+      "field_of_study": "Electrical and Computer Engineering",
+      "degree_field_of_study": "Masters in Electrical and Computer Engineering",
+      "highest_degree_field": "Masters in Electrical and Computer Engineering",
+      "professional_references_available": "Yes",
+      "number_of_references": "3",
+      "previously_applied_to_company": "No",
+      "ever_terminated_or_asked_to_resign": "No",
+      "citizen_of_restricted_countries": "No",
+      "cuba_iran_north_korea_syria_citizen": "No",
+      "plans_to_join_board_of_directors": "No",
+      "currently_on_board_of_directors": "No",
+      "government_employee_last_5_years": "No",
+      "us_government_employee": "No",
+      "us_worker_citizen_national_permanent_resident": "No",
+      "require_sponsorship_now_or_future": "Yes",
+      "will_require_visa_sponsorship": "Yes",
+      "can_submit_work_authorization_verification": "Yes",
+      "legal_right_to_work_in_country": "Yes",
+      "friends_relatives_employed_at_company": "No"
+    },
+    "dropdown_mappings": {
+      "experience_level": "Mid-Level",
+      "education_level": "Master's Degree",
+      "employment_type": "Full Time",
+      "work_authorization": "F-1 OPT",
+      "visa_status": "F-1 OPT",
+      "current_immigration_status": "F-1 OPT",
+      "work_authorization_months_remaining": "24+ months",
+      "opt_months_remaining": "24+ months",
+      "h1b_months_remaining": "N/A",
+      "security_clearance": "None",
+      "travel_willingness": "25%",
+      "willing_to_travel": "Yes",
+      "remote_work_preference": "Hybrid",
+      "work_location_preference": "On-site or Hybrid",
+      "shift_preference": "Day Shift",
+      "overtime_availability": "Yes",
+      "weekend_availability": "Occasionally",
+      "ethnicity": "Asian",
+      "race": "Asian",
+      "gender": "Male",
+      "veteran_status": "Not a Veteran",
+      "disability_status": "No Disability",
+      "protected_veteran": "I am not a protected veteran",
+      "diversity_response": "I choose to self-identify"
+    },
+    "yes_no_questions": {
+      "us_citizen": "No",
+      "permanent_resident": "No",
+      "authorized_to_work_us": "Yes",
+      "require_sponsorship": "Yes",
+      "willing_to_relocate": "Yes",
+      "willing_to_travel": "Yes",
+      "over_18": "Yes",
+      "over_21": "Yes",
+      "criminal_conviction": "No",
+      "felony_conviction": "No",
+      "ever_terminated": "No",
+      "drug_test_consent": "Yes",
+      "background_check_consent": "Yes",
+      "confidentiality_agreement": "Yes",
+      "non_compete_restrictions": "No",
+      "professional_license": "No",
+      "security_clearance": "No",
+      "cdl_license": "No",
+      "valid_drivers_license": "Yes",
+      "own_transportation": "Yes",
+      "previously_applied": "No",
+      "previously_employed": "No",
+      "worked_for_ernst_young": "No",
+      "family_member_at_ernst_young": "No",
+      "non_compete_agreement": "No",
+      "non_solicitation_agreement": "No",
+      "intellectual_property_rights": "No",
+      "secondary_employment": "No",
+      "board_of_directors": "No",
+      "supplier_employee": "No",
+      "contingent_worker": "No",
+      "third_party_subcontractor": "No",
+      "dod_employee": "No",
+      "government_employee": "No",
+      "j1_j2_visa": "No",
+      "i140_approved_180_days": "No",
+      "relatives_employed": "No",
+      "known_current_employees": "No",
+      "applying_other_positions": "Yes",
+      "contacted_by_recruiter": "No",
+      "disability": "No",
+      "veteran": "No",
+      "lgbt": "Prefer not to say",
+      "ethnicity_disclosure": "Yes"
+    }
+  },
+
+  "documents": {
+    "resume": "/Users/gokul/Automation 101/semiconductor_corrected/Gokul-Resume.pdf",
+    "resume_verification": "/Users/gokul/Automation 101/semiconductor_corrected/Gokul-Resume.pdf",
+    "resume_dft": "/Users/gokul/Automation 101/semiconductor_corrected/Gokul P Kumar_DFT_Resume.pdf",
+    "resume_pd": "/Users/gokul/Automation 101/semiconductor_corrected/Gokul_P_Kumar_PD_Resume.pdf",
+    "resume_general": "/Users/gokul/Automation 101/semiconductor_corrected/Gokul PK.pdf",
+    "transcript": "/mnt/data/Gokul_P_Kumar_Transcript.pdf",
+    "cover_letter": "",
+    "portfolio": "",
+    "writing_sample": "",
+    "references": ""
+  },
+
+  "achievements": [
+    "Systems Engineering Award by NASA at SAE Aero Design Competition (Team Vyoma)",
+    "Multiple Best Short Film Awards demonstrating communication and creativity"
+  ]
+}
